@@ -1,0 +1,42 @@
+.video-player-page {
+    padding-top: 70px;
+    min-height: 100vh;
+    background: var(--color-background);
+}
+
+.video-player-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #000;
+    position: relative;
+}
+
+.video-player {
+    width: 100%;
+    max-height: 80vh;
+    display: block;
+    background: #000;
+}
+
+.video-info-card {
+    margin-top: var(--spacing-xl);
+}
+
+@media (max-width: 768px) {
+    .video-player {
+        max-height: 60vh;
+    }
+
+    .video-info-card {
+        padding: var(--spacing-lg);
+    }
+
+    .video-info-card>div {
+        flex-direction: column !important;
+    }
+
+    .video-info-card button {
+        width: 100%;
+    }
+}

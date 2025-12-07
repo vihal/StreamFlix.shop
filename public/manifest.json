@@ -1,0 +1,21 @@
+{
+    "name": "StreamFlix",
+    "short_name": "StreamFlix",
+    "description": "Stream and share videos with friends",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#141414",
+    "theme_color": "#E50914",
+    "icons": [
+        {
+            "src": "/logo192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/logo512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

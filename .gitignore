@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (contains secrets!)
+.env
+.env.local
+.env.*.local
+
+# Database (contains user data)
+server/database.sqlite
+server/*.sqlite
+
+# Uploaded content (videos & thumbnails)
+uploads/
+uploads/videos/
+uploads/thumbnails/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cloudflare credentials (KEEP SECRET!)
+# Don't add these to version control
+# ~/.cloudflared/
+
+# Temporary files
+*.tmp
+temp_*
+
+# Test coverage
+coverage/
+
+# Certificate files accidentally in project
+cert.pem
+*.pem
+*.tar.gz

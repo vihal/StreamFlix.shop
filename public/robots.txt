@@ -1,0 +1,11 @@
+# StreamFlix Robots.txt
+# https://streamflix.shop
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://streamflix.shop/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
